@@ -1,0 +1,875 @@
+{
+  "cases": [
+    {
+      "climate": "greensboro",
+      "key": "913742600-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742600
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742600-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742600
+    },
+    {
+      "climate": "seattle",
+      "key": "913742600-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742600
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742601-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742601
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742601-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742601
+    },
+    {
+      "climate": "seattle",
+      "key": "913742601-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742601
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742602-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742602
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742602-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742602
+    },
+    {
+      "climate": "seattle",
+      "key": "913742602-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742602
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742603-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742603
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742603-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742603
+    },
+    {
+      "climate": "seattle",
+      "key": "913742603-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742603
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742604-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742604
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742604-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742604
+    },
+    {
+      "climate": "seattle",
+      "key": "913742604-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742604
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742605-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742605
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742605-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742605
+    },
+    {
+      "climate": "seattle",
+      "key": "913742605-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742605
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742606-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742606
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742606-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742606
+    },
+    {
+      "climate": "seattle",
+      "key": "913742606-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742606
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742607-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742607
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742607-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742607
+    },
+    {
+      "climate": "seattle",
+      "key": "913742607-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742607
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742608-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742608
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742608-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742608
+    },
+    {
+      "climate": "seattle",
+      "key": "913742608-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742608
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742609-greensboro",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742609
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742609-phoenix",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742609
+    },
+    {
+      "climate": "seattle",
+      "key": "913742609-seattle",
+      "kind": "rolling3",
+      "smoke": false,
+      "unit": 913742609
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742610-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742610
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742610-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742610
+    },
+    {
+      "climate": "seattle",
+      "key": "913742610-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742610
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742611-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742611
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742611-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742611
+    },
+    {
+      "climate": "seattle",
+      "key": "913742611-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742611
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742612-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742612
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742612-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742612
+    },
+    {
+      "climate": "seattle",
+      "key": "913742612-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742612
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742613-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742613
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742613-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742613
+    },
+    {
+      "climate": "seattle",
+      "key": "913742613-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742613
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742614-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742614
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742614-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742614
+    },
+    {
+      "climate": "seattle",
+      "key": "913742614-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742614
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742615-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742615
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742615-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742615
+    },
+    {
+      "climate": "seattle",
+      "key": "913742615-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742615
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742616-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742616
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742616-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742616
+    },
+    {
+      "climate": "seattle",
+      "key": "913742616-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742616
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742617-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742617
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742617-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742617
+    },
+    {
+      "climate": "seattle",
+      "key": "913742617-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742617
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742618-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742618
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742618-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742618
+    },
+    {
+      "climate": "seattle",
+      "key": "913742618-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742618
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742619-greensboro",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742619
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742619-phoenix",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742619
+    },
+    {
+      "climate": "seattle",
+      "key": "913742619-seattle",
+      "kind": "rolling8",
+      "smoke": false,
+      "unit": 913742619
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742620-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742620
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742620-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742620
+    },
+    {
+      "climate": "seattle",
+      "key": "913742620-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742620
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742621-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742621
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742621-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742621
+    },
+    {
+      "climate": "seattle",
+      "key": "913742621-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742621
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742622-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742622
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742622-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742622
+    },
+    {
+      "climate": "seattle",
+      "key": "913742622-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742622
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742623-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742623
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742623-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742623
+    },
+    {
+      "climate": "seattle",
+      "key": "913742623-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742623
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742624-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742624
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742624-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742624
+    },
+    {
+      "climate": "seattle",
+      "key": "913742624-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742624
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742625-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742625
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742625-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742625
+    },
+    {
+      "climate": "seattle",
+      "key": "913742625-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742625
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742626-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742626
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742626-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742626
+    },
+    {
+      "climate": "seattle",
+      "key": "913742626-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742626
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742627-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742627
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742627-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742627
+    },
+    {
+      "climate": "seattle",
+      "key": "913742627-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742627
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742628-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742628
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742628-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742628
+    },
+    {
+      "climate": "seattle",
+      "key": "913742628-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742628
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742629-greensboro",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742629
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742629-phoenix",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742629
+    },
+    {
+      "climate": "seattle",
+      "key": "913742629-seattle",
+      "kind": "rolling15",
+      "smoke": false,
+      "unit": 913742629
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742630-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742630
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742630-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742630
+    },
+    {
+      "climate": "seattle",
+      "key": "913742630-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742630
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742631-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742631
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742631-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742631
+    },
+    {
+      "climate": "seattle",
+      "key": "913742631-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742631
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742632-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742632
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742632-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742632
+    },
+    {
+      "climate": "seattle",
+      "key": "913742632-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742632
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742633-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742633
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742633-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742633
+    },
+    {
+      "climate": "seattle",
+      "key": "913742633-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742633
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742634-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742634
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742634-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742634
+    },
+    {
+      "climate": "seattle",
+      "key": "913742634-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742634
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742635-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742635
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742635-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742635
+    },
+    {
+      "climate": "seattle",
+      "key": "913742635-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742635
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742636-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742636
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742636-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742636
+    },
+    {
+      "climate": "seattle",
+      "key": "913742636-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742636
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742637-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742637
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742637-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742637
+    },
+    {
+      "climate": "seattle",
+      "key": "913742637-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742637
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742638-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742638
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742638-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742638
+    },
+    {
+      "climate": "seattle",
+      "key": "913742638-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742638
+    },
+    {
+      "climate": "greensboro",
+      "key": "913742639-greensboro",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742639
+    },
+    {
+      "climate": "phoenix",
+      "key": "913742639-phoenix",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742639
+    },
+    {
+      "climate": "seattle",
+      "key": "913742639-seattle",
+      "kind": "bumps",
+      "smoke": false,
+      "unit": 913742639
+    }
+  ],
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "pvlib": "0.16.1",
+    "scipy": "1.18.1"
+  },
+  "platform": "darwin",
+  "python": "3.14.7 (main, Aug  7 2026, 02:15:30) [Clang 22.1.3 ]",
+  "satlib": "cb36297ac9bdd0e1ff59a58aa002d2b265cc43f6",
+  "sources": {
+    "docs/journal/PROTOCOL.md": "b3afad07c7df90564ba7956a9302e4602f1a4f0d658249dc2403bc738a30283f",
+    "scripts/journal_real_2p.py": "fa2727add396cf6022d79ead0c2b9397d9c350877118f2e965b1d3f23717f0e0",
+    "scripts/journal_replication.py": "55aea8a283b643e693a11fbcd7612493dd854e123e29c303f23eed988f6c87ba",
+    "src/isefsim/__init__.py": "ff2f42b76b548156f7f5c6a88ff187c2d5bd8e677f1de4c7f317f1bfe97691b4",
+    "src/isefsim/baselines.py": "b5a0ced4ff25abcc1d0484e114f1837a8a724a4a8e15dfe8bbb39bb40ed26e9b",
+    "src/isefsim/bifacial.py": "62ae651148bda0a1d9876174ed4180e0bbebfce6f5faeee0a4280603f9a4178e",
+    "src/isefsim/celldiode.py": "36540a4c7c766973ebdce8f20a3eb54ceccea7ba18c60d5a302bd915ddd45a73",
+    "src/isefsim/competitors.py": "9862d84887e67dcd74cccea8b8c9779b278e23e04ec7f09d103aac4b5d8945c9",
+    "src/isefsim/lp.py": "9653cf5cb3a8e69f91000fe1a1156a904f10eddd2bc7ff931a110c03b807f6f3",
+    "src/isefsim/optimal.py": "a257dcac7f7f7af42e064f2039b3f3a837f1c3727d7cb123a11d92382999d5e6",
+    "src/isefsim/policy.py": "ff88b8b4e6bc0579d72cf625ff00facb1fc952aa525eaf52e9a88c5b1e1a5181",
+    "src/isefsim/shading.py": "345a6d45e4cdf44a45d5a588887d04a9c9e3133447613a5d8cf0e262d74b0906",
+    "src/isefsim/solar.py": "0a3292542c101591ba0deb2c1ae8d26f73d8b12c17d0050c7c0a1152c7063b2c",
+    "src/isefsim/terrain.py": "96bf3cf62c527e01cd2b1e37ad703e40bcf99c45f6f43ff475e2bd5953df9150",
+    "uv.lock": "94bf1cdd0f9dcc4e4f30a616621dd8f777a56c29206fc1551a37ada2420d4c13"
+  },
+  "weather": {
+    "greensboro": "1e96f84638ce98e6b29002bc45a27aa69bb29b0ed0368d3b52b7b1f81610c6c9",
+    "phoenix": "d98ae4efa57f7bcb42aa6f331a2c8203aed0f7b818d44c8270a66f8c8fe195dc",
+    "seattle": "6af701962775a27423e0e33172ba9374b803c88e8dbac2bf5e5224c27e79bafb"
+  }
+}

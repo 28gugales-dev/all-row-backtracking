@@ -1,0 +1,6 @@
+{
+ "width":2.1, "pitch":6, "albedo":0.2, "cells":24, "stop":60, "step":1, "node":0.5,
+ "limit":20, "hours":1, "boot":10000, "rng":60621, "confidence":95, "rough":0.01,
+ "tmy":2024,"pvgis":2023,"south":60,"tolerance":1e-9, "cutoff":1e-12,
+ "source":"docs/journal/PROTOCOL.md, docs/journal/THEORY.md and scripts/journal_replication.py"
+}

@@ -1,0 +1,1353 @@
+{
+  "cases": [
+    {
+      "climate": "site400164",
+      "key": "400164-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 400164
+    },
+    {
+      "climate": "site400168",
+      "key": "400168-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 400168
+    },
+    {
+      "climate": "site400512",
+      "key": "400512-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 400512
+    },
+    {
+      "climate": "site401052",
+      "key": "401052-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401052
+    },
+    {
+      "climate": "site401135",
+      "key": "401135-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401135
+    },
+    {
+      "climate": "site401259",
+      "key": "401259-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401259
+    },
+    {
+      "climate": "site401364",
+      "key": "401364-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401364
+    },
+    {
+      "climate": "site401442",
+      "key": "401442-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401442
+    },
+    {
+      "climate": "site401630",
+      "key": "401630-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401630
+    },
+    {
+      "climate": "site401792",
+      "key": "401792-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 401792
+    },
+    {
+      "climate": "site402515",
+      "key": "402515-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 402515
+    },
+    {
+      "climate": "site402598",
+      "key": "402598-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 402598
+    },
+    {
+      "climate": "site403177",
+      "key": "403177-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 403177
+    },
+    {
+      "climate": "site403207",
+      "key": "403207-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 403207
+    },
+    {
+      "climate": "site403232",
+      "key": "403232-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 403232
+    },
+    {
+      "climate": "site403826",
+      "key": "403826-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 403826
+    },
+    {
+      "climate": "site404054",
+      "key": "404054-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404054
+    },
+    {
+      "climate": "site404384",
+      "key": "404384-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404384
+    },
+    {
+      "climate": "site404523",
+      "key": "404523-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404523
+    },
+    {
+      "climate": "site404627",
+      "key": "404627-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404627
+    },
+    {
+      "climate": "site404656",
+      "key": "404656-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404656
+    },
+    {
+      "climate": "site404775",
+      "key": "404775-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404775
+    },
+    {
+      "climate": "site404815",
+      "key": "404815-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404815
+    },
+    {
+      "climate": "site404818",
+      "key": "404818-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404818
+    },
+    {
+      "climate": "site404922",
+      "key": "404922-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 404922
+    },
+    {
+      "climate": "site405469",
+      "key": "405469-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405469
+    },
+    {
+      "climate": "site405588",
+      "key": "405588-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405588
+    },
+    {
+      "climate": "site405678",
+      "key": "405678-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405678
+    },
+    {
+      "climate": "site405715",
+      "key": "405715-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405715
+    },
+    {
+      "climate": "site405736",
+      "key": "405736-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405736
+    },
+    {
+      "climate": "site405738",
+      "key": "405738-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405738
+    },
+    {
+      "climate": "site405951",
+      "key": "405951-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 405951
+    },
+    {
+      "climate": "site406380",
+      "key": "406380-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 406380
+    },
+    {
+      "climate": "site406463",
+      "key": "406463-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 406463
+    },
+    {
+      "climate": "site406686",
+      "key": "406686-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 406686
+    },
+    {
+      "climate": "site406756",
+      "key": "406756-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 406756
+    },
+    {
+      "climate": "site406759",
+      "key": "406759-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 406759
+    },
+    {
+      "climate": "site406939",
+      "key": "406939-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 406939
+    },
+    {
+      "climate": "site407340",
+      "key": "407340-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 407340
+    },
+    {
+      "climate": "site407398",
+      "key": "407398-t0",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 0,
+      "unit": 407398
+    },
+    {
+      "climate": "site400164",
+      "key": "400164-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 400164
+    },
+    {
+      "climate": "site400168",
+      "key": "400168-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 400168
+    },
+    {
+      "climate": "site400512",
+      "key": "400512-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 400512
+    },
+    {
+      "climate": "site401052",
+      "key": "401052-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401052
+    },
+    {
+      "climate": "site401135",
+      "key": "401135-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401135
+    },
+    {
+      "climate": "site401259",
+      "key": "401259-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401259
+    },
+    {
+      "climate": "site401364",
+      "key": "401364-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401364
+    },
+    {
+      "climate": "site401442",
+      "key": "401442-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401442
+    },
+    {
+      "climate": "site401630",
+      "key": "401630-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401630
+    },
+    {
+      "climate": "site401792",
+      "key": "401792-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 401792
+    },
+    {
+      "climate": "site402515",
+      "key": "402515-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 402515
+    },
+    {
+      "climate": "site402598",
+      "key": "402598-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 402598
+    },
+    {
+      "climate": "site403177",
+      "key": "403177-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 403177
+    },
+    {
+      "climate": "site403207",
+      "key": "403207-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 403207
+    },
+    {
+      "climate": "site403232",
+      "key": "403232-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 403232
+    },
+    {
+      "climate": "site403826",
+      "key": "403826-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 403826
+    },
+    {
+      "climate": "site404054",
+      "key": "404054-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404054
+    },
+    {
+      "climate": "site404384",
+      "key": "404384-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404384
+    },
+    {
+      "climate": "site404523",
+      "key": "404523-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404523
+    },
+    {
+      "climate": "site404627",
+      "key": "404627-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404627
+    },
+    {
+      "climate": "site404656",
+      "key": "404656-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404656
+    },
+    {
+      "climate": "site404775",
+      "key": "404775-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404775
+    },
+    {
+      "climate": "site404815",
+      "key": "404815-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404815
+    },
+    {
+      "climate": "site404818",
+      "key": "404818-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404818
+    },
+    {
+      "climate": "site404922",
+      "key": "404922-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 404922
+    },
+    {
+      "climate": "site405469",
+      "key": "405469-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405469
+    },
+    {
+      "climate": "site405588",
+      "key": "405588-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405588
+    },
+    {
+      "climate": "site405678",
+      "key": "405678-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405678
+    },
+    {
+      "climate": "site405715",
+      "key": "405715-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405715
+    },
+    {
+      "climate": "site405736",
+      "key": "405736-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405736
+    },
+    {
+      "climate": "site405738",
+      "key": "405738-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405738
+    },
+    {
+      "climate": "site405951",
+      "key": "405951-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 405951
+    },
+    {
+      "climate": "site406380",
+      "key": "406380-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 406380
+    },
+    {
+      "climate": "site406463",
+      "key": "406463-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 406463
+    },
+    {
+      "climate": "site406686",
+      "key": "406686-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 406686
+    },
+    {
+      "climate": "site406756",
+      "key": "406756-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 406756
+    },
+    {
+      "climate": "site406759",
+      "key": "406759-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 406759
+    },
+    {
+      "climate": "site406939",
+      "key": "406939-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 406939
+    },
+    {
+      "climate": "site407340",
+      "key": "407340-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 407340
+    },
+    {
+      "climate": "site407398",
+      "key": "407398-t1",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 1,
+      "unit": 407398
+    },
+    {
+      "climate": "site400164",
+      "key": "400164-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 400164
+    },
+    {
+      "climate": "site400168",
+      "key": "400168-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 400168
+    },
+    {
+      "climate": "site400512",
+      "key": "400512-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 400512
+    },
+    {
+      "climate": "site401052",
+      "key": "401052-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401052
+    },
+    {
+      "climate": "site401135",
+      "key": "401135-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401135
+    },
+    {
+      "climate": "site401259",
+      "key": "401259-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401259
+    },
+    {
+      "climate": "site401364",
+      "key": "401364-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401364
+    },
+    {
+      "climate": "site401442",
+      "key": "401442-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401442
+    },
+    {
+      "climate": "site401630",
+      "key": "401630-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401630
+    },
+    {
+      "climate": "site401792",
+      "key": "401792-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 401792
+    },
+    {
+      "climate": "site402515",
+      "key": "402515-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 402515
+    },
+    {
+      "climate": "site402598",
+      "key": "402598-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 402598
+    },
+    {
+      "climate": "site403177",
+      "key": "403177-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 403177
+    },
+    {
+      "climate": "site403207",
+      "key": "403207-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 403207
+    },
+    {
+      "climate": "site403232",
+      "key": "403232-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 403232
+    },
+    {
+      "climate": "site403826",
+      "key": "403826-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 403826
+    },
+    {
+      "climate": "site404054",
+      "key": "404054-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404054
+    },
+    {
+      "climate": "site404384",
+      "key": "404384-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404384
+    },
+    {
+      "climate": "site404523",
+      "key": "404523-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404523
+    },
+    {
+      "climate": "site404627",
+      "key": "404627-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404627
+    },
+    {
+      "climate": "site404656",
+      "key": "404656-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404656
+    },
+    {
+      "climate": "site404775",
+      "key": "404775-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404775
+    },
+    {
+      "climate": "site404815",
+      "key": "404815-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404815
+    },
+    {
+      "climate": "site404818",
+      "key": "404818-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404818
+    },
+    {
+      "climate": "site404922",
+      "key": "404922-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 404922
+    },
+    {
+      "climate": "site405469",
+      "key": "405469-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405469
+    },
+    {
+      "climate": "site405588",
+      "key": "405588-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405588
+    },
+    {
+      "climate": "site405678",
+      "key": "405678-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405678
+    },
+    {
+      "climate": "site405715",
+      "key": "405715-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405715
+    },
+    {
+      "climate": "site405736",
+      "key": "405736-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405736
+    },
+    {
+      "climate": "site405738",
+      "key": "405738-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405738
+    },
+    {
+      "climate": "site405951",
+      "key": "405951-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 405951
+    },
+    {
+      "climate": "site406380",
+      "key": "406380-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 406380
+    },
+    {
+      "climate": "site406463",
+      "key": "406463-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 406463
+    },
+    {
+      "climate": "site406686",
+      "key": "406686-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 406686
+    },
+    {
+      "climate": "site406756",
+      "key": "406756-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 406756
+    },
+    {
+      "climate": "site406759",
+      "key": "406759-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 406759
+    },
+    {
+      "climate": "site406939",
+      "key": "406939-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 406939
+    },
+    {
+      "climate": "site407340",
+      "key": "407340-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 407340
+    },
+    {
+      "climate": "site407398",
+      "key": "407398-t2",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 2,
+      "unit": 407398
+    },
+    {
+      "climate": "site400164",
+      "key": "400164-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 400164
+    },
+    {
+      "climate": "site400168",
+      "key": "400168-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 400168
+    },
+    {
+      "climate": "site400512",
+      "key": "400512-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 400512
+    },
+    {
+      "climate": "site401052",
+      "key": "401052-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401052
+    },
+    {
+      "climate": "site401135",
+      "key": "401135-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401135
+    },
+    {
+      "climate": "site401259",
+      "key": "401259-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401259
+    },
+    {
+      "climate": "site401364",
+      "key": "401364-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401364
+    },
+    {
+      "climate": "site401442",
+      "key": "401442-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401442
+    },
+    {
+      "climate": "site401630",
+      "key": "401630-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401630
+    },
+    {
+      "climate": "site401792",
+      "key": "401792-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 401792
+    },
+    {
+      "climate": "site402515",
+      "key": "402515-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 402515
+    },
+    {
+      "climate": "site402598",
+      "key": "402598-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 402598
+    },
+    {
+      "climate": "site403177",
+      "key": "403177-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 403177
+    },
+    {
+      "climate": "site403207",
+      "key": "403207-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 403207
+    },
+    {
+      "climate": "site403232",
+      "key": "403232-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 403232
+    },
+    {
+      "climate": "site403826",
+      "key": "403826-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 403826
+    },
+    {
+      "climate": "site404054",
+      "key": "404054-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404054
+    },
+    {
+      "climate": "site404384",
+      "key": "404384-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404384
+    },
+    {
+      "climate": "site404523",
+      "key": "404523-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404523
+    },
+    {
+      "climate": "site404627",
+      "key": "404627-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404627
+    },
+    {
+      "climate": "site404656",
+      "key": "404656-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404656
+    },
+    {
+      "climate": "site404775",
+      "key": "404775-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404775
+    },
+    {
+      "climate": "site404815",
+      "key": "404815-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404815
+    },
+    {
+      "climate": "site404818",
+      "key": "404818-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404818
+    },
+    {
+      "climate": "site404922",
+      "key": "404922-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 404922
+    },
+    {
+      "climate": "site405469",
+      "key": "405469-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405469
+    },
+    {
+      "climate": "site405588",
+      "key": "405588-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405588
+    },
+    {
+      "climate": "site405678",
+      "key": "405678-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405678
+    },
+    {
+      "climate": "site405715",
+      "key": "405715-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405715
+    },
+    {
+      "climate": "site405736",
+      "key": "405736-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405736
+    },
+    {
+      "climate": "site405738",
+      "key": "405738-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405738
+    },
+    {
+      "climate": "site405951",
+      "key": "405951-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 405951
+    },
+    {
+      "climate": "site406380",
+      "key": "406380-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 406380
+    },
+    {
+      "climate": "site406463",
+      "key": "406463-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 406463
+    },
+    {
+      "climate": "site406686",
+      "key": "406686-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 406686
+    },
+    {
+      "climate": "site406756",
+      "key": "406756-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 406756
+    },
+    {
+      "climate": "site406759",
+      "key": "406759-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 406759
+    },
+    {
+      "climate": "site406939",
+      "key": "406939-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 406939
+    },
+    {
+      "climate": "site407340",
+      "key": "407340-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 407340
+    },
+    {
+      "climate": "site407398",
+      "key": "407398-t3",
+      "kind": "plant",
+      "smoke": false,
+      "transect": 3,
+      "unit": 407398
+    }
+  ],
+  "packages": {
+    "numpy": "2.5.4",
+    "pandas": "3.1.0",
+    "pvlib": "0.16.1",
+    "scipy": "1.18.1"
+  },
+  "platform": "darwin",
+  "python": "3.14.7 (main, Aug  7 2026, 02:15:30) [Clang 22.1.3 ]",
+  "satlib": "cb36297ac9bdd0e1ff59a58aa002d2b265cc43f6",
+  "sources": {
+    "data/real_sites_1p.csv": "c257edb02a3cc500a96dc06126059dda7ba9630ca02e4cf89875c5abcd2f452c",
+    "docs/journal/PROTOCOL.md": "b3afad07c7df90564ba7956a9302e4602f1a4f0d658249dc2403bc738a30283f",
+    "scripts/journal_real_2p.py": "fa2727add396cf6022d79ead0c2b9397d9c350877118f2e965b1d3f23717f0e0",
+    "scripts/journal_replication.py": "55aea8a283b643e693a11fbcd7612493dd854e123e29c303f23eed988f6c87ba",
+    "src/isefsim/__init__.py": "ff2f42b76b548156f7f5c6a88ff187c2d5bd8e677f1de4c7f317f1bfe97691b4",
+    "src/isefsim/baselines.py": "b5a0ced4ff25abcc1d0484e114f1837a8a724a4a8e15dfe8bbb39bb40ed26e9b",
+    "src/isefsim/bifacial.py": "62ae651148bda0a1d9876174ed4180e0bbebfce6f5faeee0a4280603f9a4178e",
+    "src/isefsim/celldiode.py": "36540a4c7c766973ebdce8f20a3eb54ceccea7ba18c60d5a302bd915ddd45a73",
+    "src/isefsim/competitors.py": "9862d84887e67dcd74cccea8b8c9779b278e23e04ec7f09d103aac4b5d8945c9",
+    "src/isefsim/lp.py": "9653cf5cb3a8e69f91000fe1a1156a904f10eddd2bc7ff931a110c03b807f6f3",
+    "src/isefsim/optimal.py": "a257dcac7f7f7af42e064f2039b3f3a837f1c3727d7cb123a11d92382999d5e6",
+    "src/isefsim/policy.py": "ff88b8b4e6bc0579d72cf625ff00facb1fc952aa525eaf52e9a88c5b1e1a5181",
+    "src/isefsim/shading.py": "345a6d45e4cdf44a45d5a588887d04a9c9e3133447613a5d8cf0e262d74b0906",
+    "src/isefsim/solar.py": "0a3292542c101591ba0deb2c1ae8d26f73d8b12c17d0050c7c0a1152c7063b2c",
+    "src/isefsim/terrain.py": "96bf3cf62c527e01cd2b1e37ad703e40bcf99c45f6f43ff475e2bd5953df9150",
+    "uv.lock": "94bf1cdd0f9dcc4e4f30a616621dd8f777a56c29206fc1551a37ada2420d4c13"
+  },
+  "weather": {
+    "site400164": "5c8d1a99e65d3809110f088f78431dec922a1cd2fe28033bec4f89f70c881d5f",
+    "site400168": "d156a74ccb70e4ee94ca4d8241990a67fabbfa5714af95d4cb6d42002548d5d1",
+    "site400512": "aad1258fb454f33d6cb102a930c3f0c8d1ce0a3d1f5d4c0d514c76b0a3c75554",
+    "site401052": "f1a6d419f319adcb0e169871c1720db33f2faa6928765392888adc976066f911",
+    "site401135": "94bff58e3c9e2f7590648e727c94b7d2b57bea09d962d753ff347f88142eeeb2",
+    "site401259": "ac1dfa81396e153fd7cbe2386282682ad0c974e4be9e5edefac149770be0dab4",
+    "site401364": "c447e7ee9650b4852333be980677c43e6a20df1b1c37eebf196e258e0c37e4ec",
+    "site401442": "e2992aa60d8107b92888255e8c7c100341b773c5c2a64421787bf5fc3e019ce6",
+    "site401630": "1d71ebe0dc750ca6bfcbd48c8ee7de7afbef7c801365fe5393c18762a5e57692",
+    "site401792": "283ce4c0f3715c57841407e587d6d57591bb7a86bbff7909734b8735e1d0d0af",
+    "site402515": "41b3b534946620838d6ca92cdf2e78d4bf0a645204d9d763e1ba28c53788be71",
+    "site402598": "cd3e80139590554dcd94b38632a59a24200697ecdcc638692ed0b4ae18e782e6",
+    "site403177": "d32cc0e387ad77aa64ea5eebf6a062d1663fd5a668c03156718f775cb99eb140",
+    "site403207": "8b02e86724b801854219aea8f030a5e5f597e7130fee619d1d786ce13eb86596",
+    "site403232": "22f9f51af13391b3c8c19cfd1f9ce71afd6553c4d29354d4362074b62de27829",
+    "site403826": "51ecd0d686e35dd44239dd97cd6dd0fcab997071c6fce37a04e67c58e251e342",
+    "site404054": "daf85bb504bc44e9678d32a498ae6bc7ee56535c7f5f33956c0c0fdd57d8d5b1",
+    "site404384": "74ad78e33f7df6b362c1acbae295125be3a867d8dddd3d6e7c209c85cd1c7942",
+    "site404523": "f6b44ee7a697f40530b966afd8df562916282db841e4f511f7ec7c7cdea2ca9b",
+    "site404627": "0b6c89ec9a98f23d3daf7b5887e8990ff6d846961f5238c28024eb8f00177837",
+    "site404656": "b086f460a4c60aad13cbd0a613b1f591ae32ec7058eab0ea4de477c9ac6bc1e6",
+    "site404775": "810e32c7b45f451c82ba85f5b2e6460f74c2f6525fac9d989c275f0fe8252f3e",
+    "site404815": "484f8a69706ce7f21f4968b75e9e8d947bc9ba21039c2493abad1ebe120d5c30",
+    "site404818": "bbc4f70da4a5142ef9d098ea0d1841e4a6aa587e1be0e946812402df8afb9894",
+    "site404922": "47bf8499a1e58170c38f56c7923580460e5e0a987c61eaea76888522cb3efa12",
+    "site405469": "0b786bdc4603e851cc50c718607e602de28c9c4ec7cc349177b3d4ff7922104c",
+    "site405588": "01573823c40f5f6a7ac7439c17f05993914286c6b820d9793908f7297081d0b1",
+    "site405678": "c73cf33b4097679ad5a6e8b12d5a3085cde7ea03eaa5820754546811ac97d461",
+    "site405715": "797141fb8c9f24a8e817d09b1d0dc4cbd5365262332bbf8bfca381036bde64d1",
+    "site405736": "f4f0b1d2844b86997b62297ef5289a2d7fbd12cad24997b61dc21d8e9f18deaf",
+    "site405738": "753c023363fba8ecd7e6f9cdf45ba1d4dc50246395f548ae6defac20775985b8",
+    "site405951": "9c23b374e9efb4d1149218dc89bf5c8ed40e2f590856b0888c4fd18072b3e19b",
+    "site406380": "1c72f30cea7618e92d57e3544e2720dd83bd9ec2279d7ffe07f624d6b4e631c8",
+    "site406463": "9169abd151ed9e777f61811b30a506892eb77853435535aa91743a8a176c5888",
+    "site406686": "857db163311d701083775558b8b2c99701659ca34710cbdb3d3deebb136a1e71",
+    "site406756": "eec6feac0272fee5debee565b3960110c6dad2436d8502730630bc165830fdb2",
+    "site406759": "530994847a49c706a200a31f91d4828ebffd04eb899c3ca36aded3afa2f8f7d2",
+    "site406939": "527c95674b5ee056ef0126776e0e5c7c3951e19c01a82a6570eaab4969791aca",
+    "site407340": "209851fb9b2f1f7473558e0d23aff132ce585f640ef524f0a18189c068c17b8c",
+    "site407398": "a3d600e972efc1406c5dd32ac1485b1f4b8ead7b93df262e8193322a858e0e27"
+  }
+}
