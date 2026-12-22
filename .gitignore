@@ -5,3 +5,4 @@ __pycache__/
 journal-runs/
 .DS_Store
 .env*
+.venv-radiance/
