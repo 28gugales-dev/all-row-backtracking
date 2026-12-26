@@ -863,7 +863,7 @@
     "src/isefsim/optimal.py": "a257dcac7f7f7af42e064f2039b3f3a837f1c3727d7cb123a11d92382999d5e6",
     "src/isefsim/policy.py": "ff88b8b4e6bc0579d72cf625ff00facb1fc952aa525eaf52e9a88c5b1e1a5181",
     "src/isefsim/shading.py": "345a6d45e4cdf44a45d5a588887d04a9c9e3133447613a5d8cf0e262d74b0906",
-    "src/isefsim/solar.py": "0a3292542c101591ba0deb2c1ae8d26f73d8b12c17d0050c7c0a1152c7063b2c",
+    "src/isefsim/solar.py": "0e04a26449e24d0af92d3bde2ca9d80bdf744c2675aeedaca5f6f62a244b61d5",
     "src/isefsim/terrain.py": "96bf3cf62c527e01cd2b1e37ad703e40bcf99c45f6f43ff475e2bd5953df9150",
     "uv.lock": "94bf1cdd0f9dcc4e4f30a616621dd8f777a56c29206fc1551a37ada2420d4c13"
   },

@@ -41,9 +41,9 @@ def tmy_year(path=None, year=2024):
 
 
 def pvgis_year(lat, lon, name, year=2023):
-    """A typical-year for any site from PVGIS (EU JRC), fetched once and cached in data/pvgis_<name>.csv. Hourly UTC
-    stamps are the sample times (PVGIS reports them at mm:10 or similar), sun above horizon only; same columns as
-    `clearsky_day`."""
+    """A typical-year for any site from PVGIS (EU JRC), fetched once and cached in data/pvgis_<name>.csv. The light
+    belongs to 30 min after each stamp and the file's DNI was derived at the stamp, so the clock is shifted and DNI
+    recomputed (docs/journal/CLOCK_AMENDMENT.md). Sun above horizon only; same columns as `clearsky_day`."""
     from pathlib import Path
     cache = Path(__file__).resolve().parents[2] / "data" / f"pvgis_{name}.csv"
     if cache.exists():
@@ -52,8 +52,12 @@ def pvgis_year(lat, lon, name, year=2023):
         data = pvlib.iotools.get_pvgis_tmy(lat, lon, map_variables=True)[0][["ghi", "dni", "dhi"]]
         cache.parent.mkdir(exist_ok=True)
         data.to_csv(cache)
-    times = pd.DatetimeIndex([t.replace(year=year) for t in data.index])     # PVGIS coerces to 1990, a non-leap year
-    sp = pvlib.solarposition.get_solarposition(times, lat, lon)
+    times = pd.DatetimeIndex([t.replace(year=year) for t in data.index]) + pd.Timedelta("30min")   # 1990, non-leap
+    loc = pvlib.location.Location(lat, lon)
+    sp = loc.get_solarposition(times)
+    data = data.set_axis(times)
+    data["dni"] = pvlib.irradiance.dni(data.ghi, data.dhi, sp.apparent_zenith, dni_clear=loc.get_clearsky(times).dni,
+                                       clearsky_tolerance=1.1).fillna(0.)
     df = pd.DataFrame({"apparent_zenith": sp.apparent_zenith.to_numpy(), "azimuth": sp.azimuth.to_numpy(),
                        "ghi": data.ghi.to_numpy(), "dni": data.dni.to_numpy(), "dhi": data.dhi.to_numpy()}, index=times)
     df = df[df.apparent_zenith < 90].sort_index()
